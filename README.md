@@ -1,6 +1,6 @@
 ### GreenTech Solutions · Rhône (69)
 
-Projet SD2 réalisé par Peter, Rayan et Martin. Le rapport Power BI présente les diagnostics de performance énergétique des logements neufs et existants du Rhône, Métropole de Lyon comprise.
+Projet SD2 réalisé par Peter Enebi, Rayan Rehal et Martin Matray--Chalmet. Le rapport Power BI présente les diagnostics de performance énergétique des logements neufs et existants du Rhône, Métropole de Lyon comprise.
 
 #### Fichiers du projet
 
